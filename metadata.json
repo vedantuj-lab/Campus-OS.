@@ -1,0 +1,6 @@
+{
+  "name": "CampusOS",
+  "description": "One Platform for Student Success, Academic Operations and Institutional Intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

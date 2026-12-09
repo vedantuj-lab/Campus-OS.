@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg: #0A0F1C;
+  --color-surface: #111827;
+  --color-card: #161F33;
+  --color-violet: #8B5CF6;
+  --color-lavender: #A78BFA;
+  --color-campus-blue: #38BDF8;
+  --color-aurora-cyan: #22D3EE;
+  --color-emerald: #10B981;
+  --color-mint: #34D399;
+  --color-gold: #FACC15;
+  --color-amber: #F59E0B;
+  --color-coral: #FB7185;
+  --color-rose: #F43F5E;
+  --color-text: #F8FAFC;
+  --color-muted: #CBD5E1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0A0F1C;
+    color: #F8FAFC;
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  h3, h4 {
+    font-family: var(--font-sans);
+    letter-spacing: -0.01em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Layered Enterprise Dark Radial Gradients (Restrained Linear/Vercel Depth) */
+.dark-command-canvas {
+  background-color: #0A0F1C;
+  background-image:
+    radial-gradient(at 12% 4%, rgba(139, 92, 246, 0.11) 0px, transparent 42%),
+    radial-gradient(at 88% 6%, rgba(56, 189, 248, 0.09) 0px, transparent 40%),
+    radial-gradient(at 55% 44%, rgba(16, 185, 129, 0.06) 0px, transparent 45%),
+    radial-gradient(at 14% 82%, rgba(244, 63, 94, 0.06) 0px, transparent 40%),
+    radial-gradient(at 88% 92%, rgba(250, 204, 21, 0.05) 0px, transparent 42%);
+}
+
+.dark-workspace-canvas {
+  background-color: #0A0F1C;
+  background-image:
+    radial-gradient(at 92% 0%, rgba(139, 92, 246, 0.09) 0px, transparent 38%),
+    radial-gradient(at 18% 12%, rgba(56, 189, 248, 0.07) 0px, transparent 36%),
+    radial-gradient(at 82% 94%, rgba(16, 185, 129, 0.06) 0px, transparent 38%);
+}
+
+.dark-surface-band {
+  background-color: #111827;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(139, 92, 246, 0.1) 0px, transparent 45%),
+    radial-gradient(at 85% 85%, rgba(56, 189, 248, 0.08) 0px, transparent 45%);
+}
+
+/* Dark Skeleton Shimmer */
+@keyframes dark-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.dark-skeleton {
+  background: linear-gradient(90deg, #161F33 25%, #222F4A 50%, #161F33 75%);
+  background-size: 200% 100%;
+  animation: dark-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dark-skeleton {
+    animation: none;
+  }
+}
